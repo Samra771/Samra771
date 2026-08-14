@@ -23,53 +23,22 @@ I enjoy transforming mathematical and research ideas into practical machine-lear
 
 ## 🛠️ Technical Skills
 
-### Programming & Data
+* **Languages:** Python, R, SQL
+* **Machine Learning / Deep Learning:** PyTorch, Scikit-learn, Graph Neural Networks, PINNs,CNN, Time-Series Forecasting
+* **Data Analysis:** Pandas, NumPy, Statistical Analysis, Exploratory Data Analysis
+* **Data Visualization:** Tableau, Power BI, Matplotlib, GGplot2, Seaborn
+* **Graph & Network Science:** NetworkX, Centrality Analysis, Complex Networks, Dynamical Systems
+* **Tools & Development:** Git, GitHub, Jupyter Notebook, VS Code
+* **Currently Learning:** FastAPI, Docker, REST APIs, Cloud, MLOps, LLMs, RAG
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat\&logo=python\&logoColor=white)
-![R](https://img.shields.io/badge/R-276DC3?style=flat\&logo=r\&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat\&logo=numpy\&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat\&logo=pandas\&logoColor=white)
 
-* Python
-* NumPy
-* Pandas
-* Scientific computing
-* Data preprocessing
-* Exploratory data analysis
-* Statistical analysis
 
-### Artificial Intelligence & Machine Learning
 
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat\&logo=pytorch\&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat\&logo=scikitlearn\&logoColor=white)
 
-* Machine Learning
-* Deep Learning
-* Graph Neural Networks
-* Physics-Informed Neural Networks
-* Time-Series Forecasting
 
-### Data Visualization
 
-![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat\&logo=tableau\&logoColor=white)
 
-* Tableau
-* Matplotlib
-* Data visualization
-* Dashboard development
 
-### Development Tools
-
-![Git](https://img.shields.io/badge/Git-F05032?style=flat\&logo=git\&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat\&logo=github\&logoColor=white)
-
-* Git
-* GitHub
-* Jupyter Notebook
-* VS Code
-* Reproducible ML pipelines
-
----
 
 ## 🎓 Certifications & Professional Development
 
@@ -83,25 +52,6 @@ I continuously expand my technical skills through courses, research projects and
 
 ---
 
-## 🌱 Currently Expanding My Skills In
-
-I am currently strengthening the engineering side of my AI background, particularly:
-
-* SQL
-* Power BI
-* REST APIs
-* FastAPI
-* Docker
-* Cloud platforms
-* ML deployment
-* MLOps
-* LLM applications
-* Retrieval-Augmented Generation (RAG)
-* AI automation workflows
-
-I am also developing additional industry-oriented portfolio projects in **data analytics and production AI**.
-
----
 
 ## 🎯 Areas of Interest
 
