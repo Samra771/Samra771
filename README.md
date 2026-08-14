@@ -13,85 +13,6 @@ I enjoy transforming mathematical and research ideas into practical machine-lear
 
 ---
 
-## 🔬 Featured Projects
-
-### 🕸️ GNN Centrality Prediction
-
-**Graph Neural Networks for Efficient Node Centrality Approximation**
-
-Developed a message-passing GNN framework to approximate **betweenness and closeness centrality** directly from graph structure.
-
-* Built scalable graph-learning pipelines using **PyTorch**
-* Evaluated generalization across ER, BA and geometric random graphs
-* Tested zero-shot performance on real-world networks
-* Compared GNN predictions with exact shortest-path-based computation
-* Evaluated rankings using **Kendall's Tau correlation**
-
-**Tech:** Python · PyTorch · GNNs · NetworkX · Network Science
-
----
-
-### 🦠 Epi-STAGE-Net
-
-**Spatio-Temporal Graph Learning for Epidemiological Forecasting**
-
-Developed a graph-based deep-learning architecture for learning **spatio-temporal epidemic dynamics** from structured population and disease data.
-
-* Graph-based modelling of epidemiological interactions
-* Temporal representation learning
-* Structured epidemic forecasting
-* Designed for interpretable population-level predictions
-
-**Tech:** Python · PyTorch · Graph Learning · Spatio-Temporal AI · Epidemiology
-
----
-
-### 🧬 TV-PIAT
-
-**Time-Varying Physics-Informed Age-Structured Epidemic Forecasting**
-
-Developed a physics-informed AI framework for forecasting epidemic dynamics across age groups while accounting for **time-varying contact behaviour and policy interventions**.
-
-Key components include:
-
-* Age-structured SEIR modelling
-* Dynamic contact matrices
-* Policy-aware forecasting
-* Physics-based population conservation
-* Neural forecasting models
-* Extensive baseline and oracle evaluation
-
-**Tech:** Python · PyTorch · Deep Learning · Time Series · Epidemiological Modelling · Physics-Informed AI
-
----
-
-### ⚙️ IBM–PINNs
-
-**Bridging Individual-Based Models with Physics-Informed Neural Networks**
-
-A scientific machine-learning project exploring the integration of **Individual-Based Epidemiological Models (IBMs)** with **Physics-Informed Neural Networks (PINNs)**.
-
-The goal is to combine mechanistic epidemiological knowledge with neural learning to improve forecasting while maintaining physically meaningful disease dynamics.
-
-**Tech:** Python · PINNs · Scientific Machine Learning · Individual-Based Models · Epidemiology
-
----
-
-### 🌐 Dynamic Spreading in Complex Networks
-
-Research on identifying influential and super-spreading nodes using **network dynamics, cascade behaviour and centrality-based analysis**.
-
-The work combines:
-
-* Dynamical systems
-* Network science
-* Cascade modelling
-* Centrality measures
-* Graph-based machine learning
-
-**Tech:** Python · NetworkX · Dynamical Systems · Complex Networks
-
----
 
 🔗 **Explore my current projects:**
 [github.com/Samra771/samrasana](https://github.com/Samra771/samrasana)
@@ -127,18 +48,6 @@ The work combines:
 * Graph Neural Networks
 * Physics-Informed Neural Networks
 * Time-Series Forecasting
-* Scientific Machine Learning
-* Model Evaluation & Generalization
-* Neural Network Surrogate Modelling
-
-### Graph & Network Science
-
-* NetworkX
-* Graph Neural Networks
-* Centrality Analysis
-* Complex Networks
-* Dynamical Systems
-* Cascade & Spreading Dynamics
 
 ### Data Visualization
 
@@ -147,7 +56,6 @@ The work combines:
 * Tableau
 * Matplotlib
 * Data visualization
-* Scientific visualization
 * Dashboard development
 
 ### Development Tools
