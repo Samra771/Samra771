@@ -1,4 +1,4 @@
-## Hi there 👋
+
 # Hi, I'm Samra Sana 👋
 
 ### PhD Researcher | AI/ML Engineer | Data Analyst
